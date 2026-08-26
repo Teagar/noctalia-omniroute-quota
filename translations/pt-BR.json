@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "refresh_seconds": {
+      "label": "Intervalo de atualização",
+      "description": "Segundos entre consultas das cotas Codex."
+    },
+    "show_inactive": {
+      "label": "Incluir contas inativas",
+      "description": "Consulta também conexões Codex desativadas no OmniRoute."
+    },
+    "show_value": {
+      "label": "Mostrar valor na barra",
+      "description": "Exibe a menor porcentagem de cota restante."
+    }
+  },
+  "widget": {
+    "title": "Cotas OmniRoute",
+    "loading": "Carregando cotas Codex",
+    "remaining": "restante",
+    "error": "Erro de cota",
+    "no_accounts": "Nenhuma conta Codex encontrada"
+  },
+  "panel": {
+    "title": "Cotas OmniRoute",
+    "subtitle": "Capacidade das contas Codex",
+    "refreshing": "Atualizando contas Codex...",
+    "refresh": "Atualizar agora",
+    "error": "Não foi possível carregar as cotas",
+    "no_accounts": "Nenhuma conta Codex ativa foi encontrada no OmniRoute.",
+    "remaining": "restante",
+    "used": "usado",
+    "active": "ATIVA",
+    "inactive": "INATIVA",
+    "local_usage": "Uso local em 7 dias",
+    "reset_unknown": "Horário de reset indisponível",
+    "resetting": "Resetando agora",
+    "resets_days": "Reseta em {days}d {hours}h",
+    "resets_hours": "Reseta em {hours}h {minutes}m",
+    "resets_minutes": "Reseta em {minutes}m"
+  }
+}
