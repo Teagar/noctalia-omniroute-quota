@@ -23,7 +23,7 @@ The collector reads OmniRoute's local SQLite database in read-only mode, decrypt
 ## Requirements
 
 - Noctalia Shell 5.0 or newer
-- OmniRoute running locally with Codex accounts configured
+- OmniRoute running locally with Codex accounts configured, or a direct OpenCode Codex login
 - Node.js 22.5 or newer with `node:sqlite`
 
 ## Install
@@ -62,6 +62,8 @@ node scripts/get-omniroute-quota.mjs | jq .
 ```
 
 ## Security
+
+The collector also discovers the direct OpenCode login in `~/.local/share/opencode/auth.json` and deduplicates it against OmniRoute accounts by ChatGPT account ID.
 
 The plugin never writes provider credentials and never returns them to Luau. The helper process retains decrypted credentials only for the duration of each quota request.
 
